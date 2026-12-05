@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pt
+checkpoints/
+spa.txt
+spa-eng.zip
+_about.txt
+.ipynb_checkpoints/

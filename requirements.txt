@@ -1,0 +1,8 @@
+torch>=2.1
+transformers>=4.40
+sentencepiece
+sacremoses
+sacrebleu>=2.4
+numpy
+pandas
+matplotlib
