@@ -11,7 +11,7 @@ Comparación de cuatro arquitecturas seq2seq sobre Tatoeba/ManyThings (`spa.txt`
 
 ## Reproducir
 1. Abrir `notebooks/NMT_Proyecto_Final.ipynb` en Google Colab con GPU (T4).
-2. Poner la URL de este repo en `REPO_URL` (celda 0) y ejecutar todo (`Run all`).
+2. Ejecutar todo (`Run all`); la celda de setup clona este repositorio para obtener `src/`.
 3. Checkpoints e historiales se guardan en `MyDrive/Proyecto_NLP_NMT` tras cada época; si Colab se desconecta, re-ejecutar reanuda sin re-entrenar lo terminado.
 
 Local: `pip install -r requirements.txt` y abrir el notebook desde la raíz del repo.
@@ -57,4 +57,4 @@ Resultados en test (3,642 pares; ID de auditoría `dbac04ac5648`; decodificació
 - La latencia de B y C incluye el costo de recalcular el decoder en cada paso (sin caché KV).
 - El BLEU de oraciones largas se calcula con solo 31 oraciones.
 
-Notebook ejecutado: `notebooks/NMT_Proyecto_Final_ejecutado.ipynb`. Figuras en `figures/`.
+Notebook ejecutado (con salidas): `notebooks/NMT_Proyecto_Final.ipynb`. Figuras en `figures/`.
